@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Публичная оферта - Динамика</title>
+    <link rel="icon" type="image/png" href="image.png">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        :root { --gold: #C5A059; --dark: #121212; --light-text: #E0E0E0; --muted-text: #999999; }
+        body { background-color: var(--dark); color: var(--light-text); font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; font-weight: 300; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 40px; }
+
+        .header { background-color: var(--dark); backdrop-filter: blur(10px); padding: 10px 0; position: fixed; width: 100%; top: 0; z-index: 1000; border-bottom: 1px solid rgba(197, 160, 89, 0.2); }
+        .header .container-fluid { display: flex; justify-content: space-between; align-items: center; padding: 0 50px; width: 100%; }
+        .header-contacts { display: flex; flex-direction: column; gap: 4px; color: #fff; font-size: 12px; line-height: 1.4; letter-spacing: 0.5px; }
+        .header-contacts a { color: #fff; text-decoration: none; transition: color 0.3s; }
+        .header-contacts a:hover { color: var(--gold); }
+        .nav { display: flex; gap: 30px; }
+        .nav a { color: #fff; text-decoration: none; font-size: 12px; transition: color 0.3s; text-transform: uppercase; letter-spacing: 2px; }
+        .nav a:hover { color: var(--gold); }
+        .logo img { height: 120px; width: auto; display: block; filter: drop-shadow(0 0 15px rgba(197, 160, 89, 0.4)); }
+
+        .page-content { padding-top: 180px; padding-bottom: 100px; }
+        .page-title { font-size: 42px; color: #fff; margin-bottom: 60px; text-align: center; text-transform: uppercase; letter-spacing: 3px; }
+        .page-title::after { content: ''; display: block; width: 40px; height: 1px; background-color: var(--gold); margin: 25px auto 0; }
+
+        .text-block { max-width: 900px; margin: 0 auto; font-size: 16px; line-height: 2; color: var(--muted-text); text-align: left; }
+        .text-block p { margin-bottom: 20px; }
+        .text-block strong { color: #fff; font-weight: 500; }
+
+        .footer { background-color: var(--dark); color: #fff; padding: 40px 0; text-align: center; border-top: 1px solid rgba(197, 160, 89, 0.2); margin-top: 100px; }
+        .footer p { color: #777; font-size: 14px; }
+
+        @media (max-width: 768px) {
+            .header .container-fluid { flex-direction: column; gap: 15px; padding: 0 20px; }
+            .header-contacts { text-align: center; align-items: center; }
+            .nav { flex-wrap: wrap; justify-content: center; gap: 15px; }
+            .logo img { height: 80px; }
+            .page-title { font-size: 28px; }
+            .container { padding: 0 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container-fluid">
+            <div class="header-contacts">
+                <div><a href="tel:+79135120330">+7 (913) 512-03-30</a></div>
+                <div><a href="mailto:info@dinamika.ru">info@dinamika.ru</a></div>
+            </div>
+            <nav class="nav">
+                <a href="index.html">О компании</a>
+                <a href="about.html">Перевозки по РФ</a>
+                <a href="index.html#services">Услуги</a>
+                <a href="index.html#why">Почему мы</a>
+                <a href="index.html#calc">Расчет</a>
+                <a href="index.html#contacts">Контакты</a>
+            </nav>
+            <a href="index.html" class="logo">
+                <img src="image.png" alt="ДИНАМИКА">
+            </a>
+        </div>
+    </header>
+
+    <section class="page-content">
+        <div class="container fade-up" data-aos="fade-up">
+            <h1 class="page-title">Публичная оферта</h1>
+            <div class="text-block">
+                <p><strong>1. Общие положения</strong></p>
+                <p>Настоящий документ является официальным предложением (публичной офертой) ООО «ДИНАМИКА» (далее - Исполнитель) заключить договор на оказание транспортно-экспедиционных услуг на изложенных ниже условиях.</p>
+                
+                <p><strong>2. Предмет договора</strong></p>
+                <p>Исполнитель обязуется оказать услуги по перевозке грузов (в том числе с использованием рефрижераторов), а Заказчик обязуется оплатить эти услуги. Конкретный перечень услуг, маршрут и стоимость определяются на основании заявки Заказчика.</p>
+
+                <p><strong>3. Порядок оформления заявки</strong></p>
+                <p>Заявка оформляется путем заполнения формы на сайте, направления письма на электронную почту или в мессенджерах. После согласования всех деталей Исполнитель выставляет счет или подтверждает заявку иным способом.</p>
+
+                <p><strong>4. Стоимость и порядок расчетов</strong></p>
+                <p>Стоимость услуг определяется индивидуально для каждой заявки, исходя из расстояния, веса груза и требований к температурному режиму. Оплата производится в безналичном порядке или иным способом по согласованию сторон.</p>
+
+                <p><strong>5. Ответственность сторон</strong></p>
+                <p>Исполнитель несет материальную ответственность за сохранность груза с момента его принятия до момента выдачи. Стороны несут ответственность в соответствии с законодательством РФ.</p>
+
+                <p><strong>6. Срок действия оферты</strong></p>
+                <p>Оферта действует бессрочно до момента ее отзыва Исполнителем. Акцептом оферты считается факт оформления заявки и/или оплаты услуг.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 ООО «ДИНАМИКА». Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ once: true, offset: 100 });</script>
+</body>
+</html>
