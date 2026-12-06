@@ -8,43 +8,43 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
     
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
-        :root { --gold: #C5A059; --dark: #121212; --light-text: #E0E0E0; --muted-text: #999999; }
+        :root { --gold: #C5A059; --dark: #0f0f0f; --light-text: #E0E0E0; --muted-text: #888888; }
         body { background-color: var(--dark); color: var(--light-text); font-family: 'Inter', sans-serif; overflow-x: hidden; }
         h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; font-weight: 300; }
         .container { max-width: 1400px; margin: 0 auto; padding: 0 40px; }
 
-        .header { background-color: var(--dark); backdrop-filter: blur(10px); padding: 10px 0; position: fixed; width: 100%; top: 0; z-index: 1000; border-bottom: 1px solid rgba(197, 160, 89, 0.2); }
+        .header { background-color: rgba(15, 15, 15, 0.95); backdrop-filter: blur(10px); padding: 10px 0; position: fixed; width: 100%; top: 0; z-index: 1000; border-bottom: 1px solid rgba(197, 160, 89, 0.15); }
         .header .container-fluid { display: flex; justify-content: space-between; align-items: center; padding: 0 50px; width: 100%; }
-        .header-contacts { display: flex; flex-direction: column; gap: 4px; color: #fff; font-size: 12px; line-height: 1.4; letter-spacing: 0.5px; }
+        .header-contacts { display: flex; flex-direction: column; gap: 4px; color: #fff; font-size: 13px; line-height: 1.4; letter-spacing: 0.5px; }
         .header-contacts a { color: #fff; text-decoration: none; transition: color 0.3s; }
         .header-contacts a:hover { color: var(--gold); }
-        .nav { display: flex; gap: 30px; }
-        .nav a { color: #fff; text-decoration: none; font-size: 12px; transition: color 0.3s; text-transform: uppercase; letter-spacing: 2px; }
+        .nav { display: flex; gap: 35px; }
+        .nav a { color: #fff; text-decoration: none; font-size: 12px; transition: color 0.3s; text-transform: uppercase; letter-spacing: 2px; font-weight: 500; }
         .nav a:hover { color: var(--gold); }
-        .logo img { height: 120px; width: auto; display: block; filter: drop-shadow(0 0 15px rgba(197, 160, 89, 0.4)); }
+        .logo img { height: 80px; width: auto; display: block; filter: drop-shadow(0 0 10px rgba(197, 160, 89, 0.3)); }
 
-        .page-content { padding-top: 180px; padding-bottom: 100px; }
-        .page-title { font-size: 48px; color: #fff; margin-bottom: 60px; text-align: center; text-transform: uppercase; letter-spacing: 3px; }
-        .page-title::after { content: ''; display: block; width: 40px; height: 1px; background-color: var(--gold); margin: 25px auto 0; }
+        .page-content { padding-top: 200px; padding-bottom: 120px; }
+        .page-title { font-size: 48px; color: #fff; margin-bottom: 70px; text-align: center; text-transform: uppercase; letter-spacing: 4px; font-weight: 400; }
+        .page-title::after { content: ''; display: block; width: 60px; height: 1px; background-color: var(--gold); margin: 30px auto 0; }
 
-        .text-block { max-width: 900px; margin: 0 auto; font-size: 17px; line-height: 2; color: var(--muted-text); text-align: left; }
-        .text-block p { margin-bottom: 25px; }
+        .text-block { max-width: 900px; margin: 0 auto; font-size: 18px; line-height: 2.2; color: var(--muted-text); text-align: left; }
+        .text-block p { margin-bottom: 30px; }
         .text-block strong { color: #fff; font-weight: 500; }
 
-        .footer { background-color: var(--dark); color: #fff; padding: 40px 0; text-align: center; border-top: 1px solid rgba(197, 160, 89, 0.2); margin-top: 100px; }
-        .footer p { color: #777; font-size: 14px; }
+        .footer { background-color: #0a0a0a; color: #fff; padding: 50px 0; text-align: center; border-top: 1px solid #1a1a1a; margin-top: 120px; }
+        .footer p { color: #444; font-size: 13px; letter-spacing: 1px; }
 
         @media (max-width: 768px) {
-            .header .container-fluid { flex-direction: column; gap: 15px; padding: 0 20px; }
-            .header-contacts { text-align: center; align-items: center; }
-            .nav { flex-wrap: wrap; justify-content: center; gap: 15px; }
-            .logo img { height: 80px; }
+            .header .container-fluid { flex-direction: column; gap: 20px; padding: 0 20px; }
+            .nav { flex-wrap: wrap; justify-content: center; gap: 20px; }
+            .logo img { height: 60px; }
             .page-title { font-size: 32px; }
             .container { padding: 0 20px; }
+            .page-content { padding-top: 150px; }
         }
     </style>
 </head>
